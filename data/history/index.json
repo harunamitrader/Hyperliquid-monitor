@@ -1356,7 +1356,13 @@
       "file": "data/history/2026-11-30.json",
       "runCount": 280,
       "latestUpdatedAt": "2026-11-30T14:55:04.683Z"
+    },
+    {
+      "date": "2026-12-01",
+      "file": "data/history/2026-12-01.json",
+      "runCount": 1,
+      "latestUpdatedAt": "2026-11-30T15:00:01.692Z"
     }
   ],
-  "updatedAt": "2026-11-30T14:55:04.683Z"
+  "updatedAt": "2026-11-30T15:00:01.692Z"
 }
