@@ -7,17 +7,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 7009,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 7011.35,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 7079.55,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -34,17 +34,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 26058.5,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 26072.5,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 26322.5,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -61,17 +61,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 58261,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 58290,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 58517.5,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -88,17 +88,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 3666.35,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 3667.15,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 3732.45,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -115,17 +115,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 42.0175,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 41.9855,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 43.8485,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -142,17 +142,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 1286.1,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 1285.55,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 1308.55,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -169,17 +169,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
-        "date": "2026-12-14",
-        "weekday": "Mon",
-        "closePrice": 5.29705,
-        "capturedAt": "2026-12-14T21:59:23.618Z",
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 5.3,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
         "seeded": false
       },
       "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 5.4858,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
+        "date": "2026-12-14",
+        "weekday": "Mon",
+        "closePrice": 5.297,
+        "capturedAt": "2026-12-14T21:59:23.618Z",
         "seeded": false
       },
       "fridayClose": {
@@ -196,17 +196,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 76.6775,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 76.6325,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 76.2615,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -223,17 +223,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
-        "date": "2026-12-14",
-        "weekday": "Mon",
-        "closePrice": 3.33755,
-        "capturedAt": "2026-12-14T21:59:23.618Z",
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 3.33995,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
         "seeded": false
       },
       "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 3.4299,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
+        "date": "2026-12-14",
+        "weekday": "Mon",
+        "closePrice": 3.3375,
+        "capturedAt": "2026-12-14T21:59:23.618Z",
         "seeded": false
       },
       "fridayClose": {
@@ -250,17 +250,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 161.715,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 161.74,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 161.32,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -277,17 +277,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
-        "date": "2026-12-14",
-        "weekday": "Mon",
-        "closePrice": 173.797717,
-        "capturedAt": "2026-12-14T21:59:23.618Z",
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 173.803196,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
         "seeded": false
       },
       "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 174.0401,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
+        "date": "2026-12-14",
+        "weekday": "Mon",
+        "closePrice": 173.7977,
+        "capturedAt": "2026-12-14T21:59:23.618Z",
         "seeded": false
       },
       "fridayClose": {
@@ -304,17 +304,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
-        "date": "2026-12-14",
-        "weekday": "Mon",
-        "closePrice": 1.07455,
-        "capturedAt": "2026-12-14T21:59:23.618Z",
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 1.07475,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
         "seeded": false
       },
       "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 1.0789,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
+        "date": "2026-12-14",
+        "weekday": "Mon",
+        "closePrice": 1.0745,
+        "capturedAt": "2026-12-14T21:59:23.618Z",
         "seeded": false
       },
       "fridayClose": {
@@ -331,17 +331,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 46408.5,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 46340.5,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 46760.5,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
@@ -358,17 +358,17 @@
       "cutoverMinuteLocal": 0,
       "cutoverLabelJa": "06:00/07:00 JST",
       "currentSession": {
+        "date": "2026-12-15",
+        "weekday": "Tue",
+        "closePrice": 1425.15,
+        "capturedAt": "2026-12-14T22:05:22.411Z",
+        "seeded": false
+      },
+      "previousClose": {
         "date": "2026-12-14",
         "weekday": "Mon",
         "closePrice": 1423.55,
         "capturedAt": "2026-12-14T21:59:23.618Z",
-        "seeded": false
-      },
-      "previousClose": {
-        "date": "2026-12-11",
-        "weekday": "Fri",
-        "closePrice": 1444.45,
-        "capturedAt": "2026-12-11T21:54:13.798Z",
         "seeded": false
       },
       "fridayClose": {
